@@ -1,0 +1,35 @@
+.div1{
+    background-color: #2A5D5A;
+    width: 1500px; height: 800px;
+}
+h1{
+    padding: 10px;
+    margin: 100px; margin-left: 500px; margin-right: 500px;
+    text-align: center;
+    color: aliceblue;
+    background-color: black;
+
+  
+}
+.div2{
+    background-color: black;
+    width: 1000px; height: 500px;
+    border: 5px solid red;
+    margin-left: 220px; 
+    margin-right: 1000px;
+}
+.div3{
+    background-color: aqua;
+    width: 900px; height: 200px;
+    margin-left: 50px;
+margin-right: 200px;
+}
+p{
+    font-size: x-large;
+}
+.div4{
+    background-color: aqua;
+    width: 900px; height: 200px;
+    margin-left: 50px;
+    margin-right: 200px;
+}
